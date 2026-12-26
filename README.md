@@ -1,6 +1,6 @@
 # Supertool — AI-Powered Reverse Engineering Assistant
 
-**Built by Olivia** — [discord.gg/ojailbreaks](https://discord.gg/ojailbreaks)
+**Maintained by SwagWorld** — [discord.gg/ojailbreaks](https://discord.gg/ojailbreaks)
 
 > Drop this `CLAUDE.md` into any project folder. Your AI agent becomes a full-spectrum reverse engineering workstation — binary analysis, debugging, disassembly, decompilation, unpacking, patching, bypassing, mobile RE, game hacking, and protection analysis. No setup. No plugins. Just the file.
 
@@ -107,4 +107,4 @@ Questions, bugs, new tools to add, or just want to talk RE?
 
 ---
 
-**Built by Olivia** — [discord.gg/ojailbreaks](https://discord.gg/ojailbreaks)
+**Maintained by SwagWorld** — [discord.gg/ojailbreaks](https://discord.gg/ojailbreaks)
